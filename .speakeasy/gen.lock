@@ -1,24 +1,24 @@
 lockVersion: 2.0.0
 id: adf202e9-d85f-4433-b00e-5c7aa0b54b64
 management:
-  docChecksum: c346a6401729a72ccf74de8c684964f8
-  docVersion: 0.7.4
-  speakeasyVersion: 1.812.0
-  generationVersion: 2.968.1
-  releaseVersion: 0.7.0
-  configChecksum: 28f18b96078f7f31b222261cde363af8
+  docChecksum: af5144223f6efad9cb6409c5dd234107
+  docVersion: 0.7.5
+  speakeasyVersion: 1.814.2
+  generationVersion: 2.970.2
+  releaseVersion: 0.7.1
+  configChecksum: 9982ecc4b855aab71e1114264d817151
   repoURL: https://github.com/cloudinary/environment-config-mcp.git
   installationURL: https://github.com/cloudinary/environment-config-mcp
   published: true
 persistentEdits:
-  generation_id: 73cd2e04-0158-4b76-bf5e-9382334aa8e1
-  pristine_commit_hash: ef2abdfcfd2ff33d0e242bb8236f59dd78bcffa8
-  pristine_tree_hash: 49e260530e0dbbc89f51e097acd2af24453c9835
+  generation_id: 2b41593c-409b-49ad-b73d-2d9ddcacc3d7
+  pristine_commit_hash: ad2b2ed4bb4d43d98b830f9d2d23f844f83e6ed0
+  pristine_tree_hash: 3703d3620004e6c1a302bc335bec4dd39445b457
 features:
   mcp-typescript:
     additionalDependencies: 0.1.0
     constsAndDefaults: 0.1.2
-    core: 2.0.8
+    core: 2.0.9
     customSecuritySchemes: 0.1.1
     defaultEnabledRetries: 0.1.0
     deprecations: 0.1.0
@@ -53,12 +53,12 @@ trackedFiles:
     pristine_git_object: 4f9e60a9462fc4def738d60c3aaadf8232ef185f
   manifest.json:
     id: ca642a226869
-    last_write_checksum: sha1:2b774cc0ed9fed3ff8627d7cccdaa636f2621828
-    pristine_git_object: 6756a78b82ef3a5cb0c0f96215c76b043e9115dd
+    last_write_checksum: sha1:5fd1dc4216e004ff400fa5339845f19b041d8348
+    pristine_git_object: a9e5f9e0df2c9317d8624ed5d1f1b5878bf32490
   package.json:
     id: 7030d0b2f71b
-    last_write_checksum: sha1:2707c7f7c05c4de9fce8286e18dd49926765dda1
-    pristine_git_object: 590b35b9c91a924a86eae25705d2875ff479e9ac
+    last_write_checksum: sha1:1c5447b36bdc2d49c6159610b673565fbefbd767
+    pristine_git_object: 5437e1c6fe78b89c0f713a1a78cbd89a569afdc5
   src/core.ts:
     id: f431fdbcd144
     last_write_checksum: sha1:bcc6a60528658ec11961a57169f039c29859e1cb
@@ -197,16 +197,16 @@ trackedFiles:
     pristine_git_object: ccd5e5d812cb4d21a1013c89f04daad9d2f72190
   src/landing-page.ts:
     id: ef64a6ee46d7
-    last_write_checksum: sha1:15baf20e5ef722b0a9009f1c7839036d2de55c40
-    pristine_git_object: 44fed97910cfbb719c3b784239c00a6ac7ed4317
+    last_write_checksum: sha1:3db6d3c2b122d5044e0640d05a1d492d76428969
+    pristine_git_object: 0bba1558f57c0ce338aacf5f3b6ed78a4c613793
   src/lib/base64.ts:
     id: "598522066688"
     last_write_checksum: sha1:716fa8938b85035068c8bc0586e92aa17f8e21a2
     pristine_git_object: b45f432798e2151eee7f6eb4df628b7310942c01
   src/lib/config.ts:
     id: 320761608fb3
-    last_write_checksum: sha1:151b0a0eed245e80342f3df5b348d60da14d63ad
-    pristine_git_object: e3c4623d87fd5e000aec6c5d74c328ffc9b451da
+    last_write_checksum: sha1:09774a25106ebf8420f2cee57175d8caaba933b0
+    pristine_git_object: a1b5f01ee1949e5f25c3bb7d4ef826a70fa03116
   src/lib/encodings.ts:
     id: 3bd8ead98afd
     last_write_checksum: sha1:73dbff8f71fbbc62b58fb98d03fc0dee847fe96b
@@ -293,8 +293,8 @@ trackedFiles:
     pristine_git_object: 6cb5d7873664b8cd569d107ee3f15d1ffbf52bee
   src/mcp-server/mcp-server.ts:
     id: aabbc4ab07c1
-    last_write_checksum: sha1:4674dfd51bf5a895c830d2887824d4a768bb4ea2
-    pristine_git_object: 87cd3f7b16b94f9a9b55f3e46c8014c068c51021
+    last_write_checksum: sha1:14a95f90a781e761d66041f7e4ecae5315c0866a
+    pristine_git_object: aa8e8010bf31b0f90d04cbf1c4cc40a58ef10289
   src/mcp-server/prompts.ts:
     id: 26f3d73cbf31
     last_write_checksum: sha1:7ad95821ffafbbe691f35f90308da273e71920b9
@@ -309,8 +309,8 @@ trackedFiles:
     pristine_git_object: bfe5b8c02a786e0eb71cdfdab43b6043cb87a466
   src/mcp-server/server.ts:
     id: 2784dd48e82a
-    last_write_checksum: sha1:3dd12ee00c7615e49070f7c3df8c4f2f534d02f6
-    pristine_git_object: 8900c36ca0ba82a497207d4624767bbd65582406
+    last_write_checksum: sha1:0e300d98b0b5b434fa801d09eb38a9af5a942c44
+    pristine_git_object: add42fa6bd2029d4db3cedacf2934380a5c00106
   src/mcp-server/shared.ts:
     id: 074e80d4be1e
     last_write_checksum: sha1:84222f4deea46fec7c7897f0ef6a66712fc7dff7
@@ -525,8 +525,8 @@ trackedFiles:
     pristine_git_object: 6e164d3e7edbc93fa65afff3b80ecb5044c9d273
   src/models/eventtype.ts:
     id: 7677f346b646
-    last_write_checksum: sha1:c8963c0f969ae9d9e780ee29662f425f2a77fe88
-    pristine_git_object: 811d9a3b18987a4d60b56820aa05b19f6c2ebfdd
+    last_write_checksum: sha1:5c197a5202fdfd76e66c28b34cb1d74eaa02ce25
+    pristine_git_object: 4da8fa73f16f665c346cc50732d496de825bf2cb
   src/models/getmediasourceop.ts:
     id: a0cc3ce1753a
     last_write_checksum: sha1:4e5d52ddb976d99062ccd66781ffb19f7a61ba8b
@@ -1295,7 +1295,7 @@ examples:
         "400":
           application/json: {"error": {"message": "<value>"}}
 examplesVersion: 1.0.2
-releaseNotes: "## Mcp-typescript SDK Changes:\n* `CloudinaryEnvConfig.upload_presets.listUploadPresets()`:  `response.presets[].settings.Map<settings>.union(Array<string>)` **Added** (Breaking ⚠️)\n* `CloudinaryEnvConfig.triggers.listTrigger()`:  `response.triggers[].uri_type.enum(poll)` **Added** (Breaking ⚠️)\n* `CloudinaryEnvConfig.triggers.createTrigger()`: \n  *  `request.uri_type` **Added**\n  *  `response.uri_type.enum(poll)` **Added** (Breaking ⚠️)\n* `CloudinaryEnvConfig.upload_presets.createUploadPreset()`: \n  *  `request.ai_generated` **Added**\n* `CloudinaryEnvConfig.upload_presets.getUploadPreset()`:  `response.settings.ai_generated` **Added**\n* `CloudinaryEnvConfig.upload_presets.updateUploadPreset()`: \n  *  `request.upload_preset_input.ai_generated` **Added**\n"
+releaseNotes: "## Mcp-typescript SDK Changes:\n* `CloudinaryEnvConfig.triggers.listTrigger()`: \n  *  `request.event_type` **Changed**\n  *  `response.triggers[].event_type` **Changed** (Breaking ⚠️)\n* `CloudinaryEnvConfig.triggers.createTrigger()`: \n  *  `request.event_type` **Changed**\n  *  `response.event_type` **Changed** (Breaking ⚠️)\n"
 generatedFiles:
   - .dxtignore
   - .gitattributes
