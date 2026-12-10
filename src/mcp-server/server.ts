@@ -60,7 +60,7 @@ export function createMCPServer(deps: {
 }) {
   const server = new McpServer({
     name: "CloudinaryEnvConfig",
-    version: "0.7.0",
+    version: "0.7.1",
     ...serverInfo,
   }, { instructions });
 
